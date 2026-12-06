@@ -1,0 +1,20 @@
+NIGHTREV GAMES — WEBSITE-ENTWURF (06.12.2026)
+
+Die vom Anbieter angegebenen Kontaktdaten sind in allen vier Webseiten ergänzt. Keine Telefonnummer oder USt-ID erfunden. Die Website ist NICHT online und nicht rechtlich freigegeben.
+
+Vorschau: ZIP entpacken und index.html öffnen.
+
+Vor Veröffentlichung:
+- Prüfen, ob die angegebene Anschrift als ladungsfähige Anschrift verwendet und öffentlich angezeigt werden soll.
+- Für das Impressum nach § 5 DDG weitere Kontaktmöglichkeit/Erreichbarkeit und etwaige weitere Pflichtangaben prüfen; keine USt-ID angeben, solange keine entsprechende Nummer vorhanden ist. Eine im Händlerprofil der Play Console erforderliche Telefonnummer separat klären.
+- Gewerbliche Tätigkeit vor Aufnahme bzw. nach den tatsächlich geltenden Voraussetzungen mit Gewerbeamt klären.
+- Datenschutz und Nutzungsbedingungen vervollständigen und rechtlich prüfen (offene Punkte sind in den Entwürfen markiert). Die tatsächliche Release-Fassung, Hosting, E-Mail, Datenspeicherung und etwaige Übermittlungen prüfen. Für spätere Werbung und Käufe aktualisieren.
+- Erst nach Freigabe die Entwurfshinweise entfernen.
+- Anschließend die Website-Dateien (nicht diese interne Checkliste) in ein separates Repository hochladen und GitHub Pages für main / (root) aktivieren. Keine Schlüssel oder Passwörter hochladen.
+- Öffentlich erreichbare HTTPS-URL zu privacy.html in Play Console eintragen und im nächsten Spielupdate verlinken.
+
+Quellen:
+https://www.gesetze-im-internet.de/ddg/__5.html
+https://support.google.com/googleplay/android-developer/answer/9859455?hl=de
+
+Keine bestätigte rechtliche Konformität.
