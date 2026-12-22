@@ -121,3 +121,16 @@
  .ah-step{display:grid;place-items:center;flex:0 0 42px;height:46px;padding:0;border:1px solid #795794;border-radius:12px;background:#281937;color:#ffc9f0;font:500 30px/1 system-ui;cursor:pointer}
  .ah-step:active{background:#56255b}
 }
+
+.nr-fleet{display:grid;grid-template-columns: minmax(0, .85fr) minmax(0,1.15fr);align-items:center;gap:clamp(22px,5vw,64px)}
+.nr-fleet h2{line-height:1.04}.nr-chooser{display:grid;grid-template-columns:46px minmax(0,1fr) 46px;gap:8px}
+.nr-chooser button,.nr-chooser select,.nr-help select{min-width:0;min-height:48px;font:inherit;font-weight:700;border-radius:12px;border:1px solid #736082;color:white;background:#211832;padding:0 12px;cursor:pointer}
+.nr-chooser button{font-size:21px;padding:0;color:#7af3f7}.nr-chooser button:hover,.nr-chooser select:hover{border-color:#7af3f7}.nr-chooser select{width:100%;text-overflow:ellipsis}
+.nr-bay{position:relative;overflow:hidden;isolation:isolate;margin:0;border:1px solid #75548c;border-radius:20px;background:radial-gradient(ellipse at 70% 22%,#68276e 0%,transparent 55%),linear-gradient(140deg,#172748,#251632 65%);touch-action:pan-y pinch-zoom}
+.nr-bay:before{content:"";position:absolute;inset:10% 12% auto;height:3px;border-radius:8px;background:linear-gradient(90deg,#7af3f7,#ebefff,#ff6ec9);box-shadow:0 0 17px #e792ff;transform:skewX(-38deg)}
+.nr-bay img{display:block;width:94%;height:auto;margin:2% auto 0;position:relative;z-index:1;pointer-events:none}
+.nr-grid{position:absolute;left:-35%;right:-35%;top:53%;height:85%;transform:perspective(152px) rotateX(58deg);transform-origin:top;background:repeating-linear-gradient(90deg,#e1bcff29 0 1px,transparent 1px 42px),repeating-linear-gradient(#a58fe835 0 1px,transparent 1px 16px),linear-gradient(#2c1f46,#111020)}
+.nr-bay figcaption{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:8px;background:#100e20db;padding:14px 5%;font-size:clamp(16px,2vw,22px);line-height:1.25}
+.nr-bay small{display:block;font-size:clamp(12px,1.3vw,15px);color:#cabdde;margin-top:3px}.nr-bay b{font:700 14px monospace;color:#73eff7;white-space:nowrap}
+.nr-help{padding:10px 0}.nr-help summary{cursor:pointer;font-weight:700;color:#84ebf8}.nr-help select,.nr-help .button{display:block;width:100%;margin:8px 0}.nr-help label{display:block;margin-top:14px}.nr-help select{font-size:14px}
+@media(max-width:770px){.nr-fleet{grid-template-columns:minmax(0,1fr)}.nr-chooser{grid-template-columns:42px minmax(0,1fr) 42px;gap:6px}.nr-chooser select{font-size:15px;padding:0 5px}}
