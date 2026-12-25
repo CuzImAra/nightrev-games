@@ -256,3 +256,32 @@ body.home #garage .view-switch[hidden]{display:none}
   .home .release :is(p,li) {max-width:105ch}
   .home .section {padding-top:clamp(94px,6vw,170px)}
 }
+
+/* Google Play release · 5.2.5 */
+body.home .webcta{align-items:stretch}
+body.home .webcta .play-store{display:inline-flex;align-items:center;justify-content:center;gap:.48em;letter-spacing:.025em}
+body.home .webcta .play-store svg{width:1.04em;height:1.04em}
+body.home .webcta #playMovie{gap:.52em;font-size:clamp(17px,1.34vw,36px);background:#101329dc;border:1px solid #676787;text-transform:uppercase}
+body.home #playMovie:before{margin:0;border-left-color:#61f9ff}
+body.home #playMovie:hover{border-color:var(--cyan);color:var(--cyan)}
+body.home .mast .launch-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;font:500 clamp(13px,1vw,22px)/1.4 'Space Grotesk',sans-serif;color:#d3d5eb;margin-top:clamp(12px,1.1vw,30px)}
+body.home .mast .build-link{margin:0;color:#6cf8ff;font-size:inherit;line-height:1.4;padding:.45em 0}
+body.home .mast .build-link:hover,body.home .nr525 .play-text:hover{text-decoration:underline}
+body.home .webcta a:focus-visible,body.home .build-link:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+#trailer .trailer-version{font:500 13px/1.3 'Space Grotesk',sans-serif;color:#c4cce1;justify-self:center}
+#trailer div{max-height:88dvh;overflow-y:auto}
+#trailer video{max-height:calc(88dvh - 138px);object-fit:contain}
+body.home .launch-story{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:clamp(18px,2.4vw,48px)}
+body.home .nr525 .launch-photo{display:block;min-width:0;border-radius:8px;overflow:hidden;border:1px solid #4d456b}
+body.home .nr525 .launch-photo:hover{border-color:#51f2f1}
+body.home .nr525 .launch-photo img{width:100%;height:auto;display:block}
+body.home .nr525 .play-text{display:inline-block;margin-top:12px;padding:8px 0;color:#60efff;font-weight:700}
+body.home .faq-list a[href*="play.google"]{color:#69f7ff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){body.home .launch-story{grid-template-columns:1fr}}
+@media(max-width:615px){
+ body.home .webcta{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:462px}
+ body.home .webcta .play-store,body.home .webcta #playMovie{padding:0 6px;font-size:clamp(15px,4.6vw,20px);min-height:51px;gap:7px}
+ body.home .mast .launch-meta{gap:4px 12px;font-size:clamp(12px,3.55vw,14px);margin-top:9px}
+ body.home .mast{padding-bottom:22px}
+}
+@media(max-width:350px){body.home .webcta{gap:6px}body.home .webcta #playMovie:before{border-width:5px 0 5px 8px}}
